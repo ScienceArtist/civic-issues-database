@@ -1,6 +1,6 @@
 #  Civic Issues Analytics Summary
 
-**Generated:** 30/11/2026, 5:47:21 pm
+**Generated:** 1/12/2026, 8:06:51 am
 
 ##  Overview
 - **Total Reports:** 159
